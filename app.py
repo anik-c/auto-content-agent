@@ -21,4 +21,8 @@ initial_state: AgentState = {
 
 result = graph.invoke(initial_state)
 
+print("----- PLAN -----")
 print(result["plan"])
+
+print("\n----- DRAFT OUTPUT -----")
+print(result["draft_output"])

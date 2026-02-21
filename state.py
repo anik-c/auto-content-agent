@@ -7,4 +7,5 @@ class AgentState(TypedDict):
     intermediate_steps: List[str]
     draft_output: str
     critic_feedback: str
+    score:int
     final_output: str
